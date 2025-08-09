@@ -1,0 +1,452 @@
+/* Mobile-First Responsive Design */
+
+/* Tablet Styles */
+@media screen and (max-width: 1024px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    .hero-container {
+        gap: 2rem;
+    }
+    
+    .services-grid {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 1.5rem;
+    }
+    
+    .pricing-grid {
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    }
+    
+    .contact-content {
+        gap: 2rem;
+    }
+}
+
+/* Mobile Styles */
+@media screen and (max-width: 768px) {
+    :root {
+        --container-padding: 15px;
+        --section-padding: 60px 0;
+    }
+    
+    /* Typography - Mobile */
+    h1 {
+        font-size: var(--h1-mobile);
+    }
+    
+    h2 {
+        font-size: var(--h2-mobile);
+    }
+    
+    h3 {
+        font-size: var(--h3-mobile);
+    }
+    
+    body {
+        font-size: var(--body-mobile);
+    }
+    
+    .btn {
+        font-size: var(--button-mobile);
+        padding: 12px 24px;
+    }
+    
+    /* Navigation - Mobile */
+    .nav-menu {
+        position: fixed;
+        left: -100%;
+        top: 70px;
+        flex-direction: column;
+        background-color: var(--primary-black);
+        width: 100%;
+        text-align: center;
+        transition: 0.3s;
+        box-shadow: 0 10px 27px rgba(0, 0, 0, 0.05);
+        padding: 2rem 0;
+        gap: 1rem;
+    }
+    
+    .nav-menu.active {
+        left: 0;
+    }
+    
+    .hamburger {
+        display: flex;
+    }
+    
+    .hamburger.active .bar:nth-child(2) {
+        opacity: 0;
+    }
+    
+    .hamburger.active .bar:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+    
+    .hamburger.active .bar:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+    
+    /* Hero Section - Mobile */
+    .hero {
+        min-height: 80vh;
+        text-align: center;
+    }
+    
+    .hero-container {
+        flex-direction: column;
+        gap: 2rem;
+    }
+    
+    .hero-content {
+        order: 2;
+    }
+    
+    .hero-image {
+        order: 1;
+    }
+    
+    .hero-title {
+        font-size: var(--h1-mobile);
+        margin-bottom: 1rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .hero-buttons {
+        justify-content: center;
+        gap: 0.5rem;
+    }
+    
+    .car-illustration {
+        font-size: 4rem;
+    }
+    
+    /* Services Grid - Mobile */
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .service-card {
+        padding: 1.5rem;
+    }
+    
+    .service-image {
+        height: 150px;
+        margin-bottom: 1rem;
+    }
+    
+    .service-icon {
+        font-size: 2.5rem;
+    }
+    
+    .hero-service-img {
+        max-width: 100%;
+        border-radius: 10px;
+    }
+    
+    /* Pricing Grid - Mobile */
+    .pricing-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .pricing-card.featured {
+        transform: none;
+    }
+    
+    .pricing-card.featured:hover {
+        transform: translateY(-5px);
+    }
+    
+    /* Contact Section - Mobile */
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .contact-form {
+        padding: 1.5rem;
+    }
+    
+    /* Footer - Mobile */
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        text-align: center;
+    }
+    
+    /* Modal - Mobile */
+    .modal-content {
+        margin: 10% auto;
+        padding: 1.5rem;
+        width: 95%;
+    }
+    
+    /* Facilities Grid - Mobile */
+    .facilities-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .facility-item {
+        padding: 1rem;
+    }
+    
+    /* Form Elements - Mobile */
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        padding: 10px;
+        font-size: 16px; /* Prevents zoom on iOS */
+    }
+    
+    /* Button Adjustments - Mobile */
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .hero-buttons .btn {
+        width: 200px;
+    }
+}
+
+/* Small Mobile Styles */
+@media screen and (max-width: 480px) {
+    :root {
+        --container-padding: 10px;
+        --section-padding: 40px 0;
+    }
+    
+    .nav-logo {
+        gap: 5px;
+    }
+    
+    .nav-logo h2 {
+        font-size: 1.2rem;
+    }
+    
+    .logo-img {
+        height: 30px;
+        max-width: 120px;
+    }
+    
+    /* Logo Responsive Styles */
+    .logo-img {
+        height: 35px;
+        max-width: 150px;
+    }
+    
+    .hero-logo-img {
+        height: 60px;
+        max-width: 300px;
+    }
+    
+    .footer-logo-img {
+        height: 25px;
+        max-width: 120px;
+    }
+    
+    .hero-title {
+        font-size: 28px;
+    }
+    
+    .hero-logo-img {
+        height: 50px;
+        max-width: 250px;
+    }
+    
+    .section-title {
+        font-size: 28px;
+    }
+    
+    .service-card {
+        padding: 1rem;
+    }
+    
+    .service-image {
+        height: 120px;
+        margin-bottom: 0.8rem;
+    }
+    
+    .hero-service-img {
+        border-radius: 8px;
+    }
+    
+    .pricing-card {
+        padding: 1.5rem;
+    }
+    
+    .contact-form {
+        padding: 1rem;
+    }
+    
+    .modal-content {
+        padding: 1rem;
+        margin: 15% auto;
+    }
+    
+    .offer-price {
+        font-size: 2rem;
+    }
+    
+    .hero-buttons .btn {
+        width: 180px;
+        padding: 10px 20px;
+    }
+}
+
+/* Large Desktop Styles */
+@media screen and (min-width: 1400px) {
+    .container {
+        max-width: 1400px;
+    }
+    
+    .hero-title {
+        font-size: 64px;
+    }
+    
+    .section-title {
+        font-size: 48px;
+    }
+    
+    .services-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+    
+    .pricing-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* High DPI Displays */
+@media screen and (-webkit-min-device-pixel-ratio: 2),
+       screen and (min-resolution: 192dpi) {
+    .service-icon,
+    .car-illustration {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+}
+
+/* Landscape Mobile */
+@media screen and (max-height: 500px) and (orientation: landscape) {
+    .hero {
+        min-height: 100vh;
+        padding: 40px 0;
+    }
+    
+    .hero-container {
+        flex-direction: row;
+    }
+    
+    .hero-title {
+        font-size: 32px;
+    }
+    
+    .nav-menu {
+        top: 60px;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .navbar,
+    .hamburger,
+    .modal,
+    .hero-buttons,
+    .btn {
+        display: none !important;
+    }
+    
+    body {
+        background: white !important;
+        color: black !important;
+    }
+    
+    .hero {
+        background: white !important;
+    }
+    
+    h1, h2, h3, h4, h5, h6 {
+        color: black !important;
+    }
+    
+    .service-card,
+    .pricing-card,
+    .contact-form {
+        border: 1px solid #ccc !important;
+        background: white !important;
+    }
+}
+
+/* Accessibility Improvements */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+    
+    .car-illustration {
+        animation: none;
+    }
+}
+
+/* Focus Styles for Keyboard Navigation */
+@media (prefers-reduced-motion: no-preference) {
+    .nav-link:focus,
+    .btn:focus,
+    input:focus,
+    select:focus,
+    textarea:focus {
+        outline: 2px solid var(--action-orange);
+        outline-offset: 2px;
+    }
+}
+
+/* Dark Mode Support (if system preference) */
+@media (prefers-color-scheme: dark) {
+    /* Already dark by default, but can add specific adjustments */
+    .modal-content {
+        box-shadow: 0 10px 30px rgba(255, 107, 53, 0.1);
+    }
+}
+
+/* Hover Effects - Only on devices that support hover */
+@media (hover: hover) {
+    .service-card:hover {
+        transform: translateY(-10px);
+    }
+    
+    .pricing-card:hover {
+        transform: translateY(-5px);
+    }
+    
+    .facility-item:hover {
+        transform: translateY(-3px);
+    }
+}
+
+/* Touch Device Optimizations */
+@media (hover: none) {
+    .btn {
+        min-height: 44px; /* Minimum touch target size */
+    }
+    
+    .nav-link {
+        padding: 10px;
+    }
+    
+    .service-card,
+    .pricing-card,
+    .facility-item {
+        transition: none;
+    }
+}
